@@ -1,0 +1,63 @@
+.login-container {
+  height: 420px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+  font-family: "Poppins", sans-serif;
+}
+
+.login-box {
+  background-color: white;
+  padding: 40px 50px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 350px;
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: 600;
+}
+
+.login-box input {
+  padding: 10px;
+  width: 100%;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.login-box button {
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  margin-bottom: 10px;
+  font-size: 15px;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover effects */
+.bus-btn {
+  background-color: #007bff;
+}
+
+.bus-btn:hover {
+  background-color: #0056b3;
+}
+
+.ticket-btn {
+  background-color: #28a745;
+  margin-bottom: 0;
+}
+
+.ticket-btn:hover {
+  background-color: #1e7e34;
+}

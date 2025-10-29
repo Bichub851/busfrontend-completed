@@ -1,0 +1,100 @@
+.bookbuses-container {
+  max-width: 900px;
+  margin: 40px auto;
+  font-family: "Poppins", sans-serif;
+}
+
+.bookbuses-container h2 {
+  text-align: center;
+  color: #0d6efd;
+  margin-bottom: 20px;
+}
+
+.no-buses {
+  text-align: center;
+  color: gray;
+}
+
+.buses-table,
+.bookings-table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.buses-table th,
+.buses-table td,
+.bookings-table th,
+.bookings-table td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.buses-table th,
+.bookings-table th {
+  background-color: #e9ecef;
+}
+
+.book-btn {
+  padding: 5px 10px;
+  background-color: #198754;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.book-btn:hover {
+  background-color: #146c43;
+}
+
+.booking-form-container {
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+  border: 1px solid #ccc;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.booking-form-container h3 {
+  text-align: center;
+  color: #0d6efd;
+  margin-bottom: 15px;
+}
+
+.booking-form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.booking-form-container input,
+.booking-form-container select {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.confirm-btn {
+  padding: 10px;
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.confirm-btn:hover {
+  background-color: #0b5ed7;
+}
+
+.bookings-table-container h3 {
+  text-align: center;
+  color: #0d6efd;
+  margin-bottom: 10px;
+}
